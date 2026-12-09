@@ -1,0 +1,10 @@
+status: success
+signed: 1
+apk: total 1352
+apk: drwxr-xr-x 2 runner runner    4096 Dec  9 20:28 .
+apk: drwxr-xr-x 3 runner runner    4096 Dec  9 20:28 ..
+apk: -rw-r--r-- 1 runner runner 1370541 Dec  9 20:28 app-release.apk
+apk: -rw-r--r-- 1 runner runner     425 Dec  9 20:28 output-metadata.json
+version: 1.9.0
+commit: 97ac3662e71d450643cea0dc5cf15c607cb31a23
+time: Wed Dec  9 20:28:46 UTC 2026
