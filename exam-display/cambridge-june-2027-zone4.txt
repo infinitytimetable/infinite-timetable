@@ -1,0 +1,350 @@
+# Cambridge Final Exam Timetable June 2027, Administrative zone 4 (Version 1, November 2026)
+# date | prefix | subject | code/component | duration | session
+2027-04-26|IG|Islamiyat|0493/12|1h 30m|AM
+2027-04-26|IG|Mandarin Chinese|0547/42|1h 15m|AM
+2027-04-26|IG|Biology (Core)|0610/32|1h 15m|AM
+2027-04-26|IG|Biology (Extended)|0610/42|1h 15m|AM
+2027-04-26|OL|Islamiyat|2058/12|1h 30m|AM
+2027-04-26|AS|Chinese Language|8238/32|1h 30m|AM
+2027-04-26|AS|English Language|9093/12|2h 15m|AM
+2027-04-26|AL|Chinese Language & Literature|9868/22|2h|AM
+2027-04-26|IG|Swahili|0262/01|2h|PM
+2027-04-26|IG|First Language French|0501/01|2h|PM
+2027-04-26|IG|First Language Chinese|0509/12|2h 15m|PM
+2027-04-26|IG|First Language Turkish|0513/01|2h|PM
+2027-04-26|OL|Bengali|3204/01|2h|PM
+2027-04-26|OL|Sinhala|3205/01|1h 30m|PM
+2027-04-26|OL|Tamil|3226/01|1h 30m|PM
+2027-04-26|AS|French Language|8028/32|1h 30m|PM
+2027-04-26|AS|Thinking Skills|9694/12|1h 30m|PM
+2027-04-26|AL|Spanish Language & Literature|9844/22|2h|PM
+2027-04-26|AL|Urdu Language & Literature|9866/02|2h|PM
+2027-04-27|IG|Literature in Spanish|0474/12|1h 30m|AM
+2027-04-27|IG|Chemistry (Core)|0620/32|1h 15m|AM
+2027-04-27|IG|Chemistry (Extended)|0620/42|1h 15m|AM
+2027-04-27|OL|Chemistry|5070/22|1h 45m|AM
+2027-04-27|AS|Chemistry (Practical - Advanced)|9701/33|2h|AM
+2027-04-27|AS|Psychology|9990/12|1h 30m|AM
+2027-04-27|IG|Sanskrit|0499/12|1h 30m|PM
+2027-04-27|IG|Italian (Listening - Multiple Choice)|0535/12|50m|PM
+2027-04-27|IG|Italian|0535/42|1h|PM
+2027-04-27|IG|Arabic|0544/22|1h|PM
+2027-04-27|OL|First Language Urdu|3247/01|1h 30m|PM
+2027-04-27|OL|Second Language Urdu|3248/01|1h 45m|PM
+2027-04-27|AS|Environmental Management|8291/12|1h 45m|PM
+2027-04-27|AS|Marine Science|9693/12|1h 45m|PM
+2027-04-28|IG|French|0520/42|1h|AM
+2027-04-28|IG|Mandarin Chinese (Listening - Multiple Choice)|0547/12|40m|AM
+2027-04-28|IG|Cambridge International Mathematics (Core)|0607/12|1h 15m|AM
+2027-04-28|IG|Cambridge International Mathematics (Extended)|0607/22|1h 30m|AM
+2027-04-28|IG|Japanese|0716/04|1h 15m|AM
+2027-04-28|AS|English General Paper|8021/12|1h 15m|AM
+2027-04-28|AS|Language & Literature in English|8695/22|2h|AM
+2027-04-28|AS|Literature in English|9695/12|2h|AM
+2027-04-28|AL|Chinese Language & Literature|9868/32|2h|AM
+2027-04-28|IG|Mathematics (Without Coursework) (Core)|0580/12|1h 30m|PM
+2027-04-28|IG|Mathematics (Without Coursework) (Extended)|0580/22|2h|PM
+2027-04-28|OL|Mathematics Syllabus D|4024/12|2h|PM
+2027-04-28|AS|Spanish Language|8022/32|1h 30m|PM
+2027-04-28|AS|Mathematics (Pure Mathematics 1)|9709/12|1h 50m|PM
+2027-04-29|IG|English (as an Additional Language)|0472/22|1h|AM
+2027-04-29|IG|English (as an Additional Language)|0472/42|1h|AM
+2027-04-29|IG|First Language English (Oral Endorsement)|0500/12|2h|AM
+2027-04-29|IG|English as a Second Language (Speaking Endorsement)|0510/12|2h|AM
+2027-04-29|IG|English as a Second Language (Count-in Speaking)|0511/12|2h|AM
+2027-04-29|OL|English Language|1123/22|2h|AM
+2027-04-29|AS|Physics (Practical - Advanced)|9702/33|2h|AM
+2027-04-29|AS|Psychology|9990/22|1h 30m|AM
+2027-04-29|IG|Global Perspectives|0457/12|1h 25m|PM
+2027-04-29|IG|Geography|0460/12|1h 45m|PM
+2027-04-29|OL|Global Perspectives|2069/12|1h 25m|PM
+2027-04-29|AS|Travel & Tourism|9395/12|2h|PM
+2027-04-29|AS|Marine Science|9693/22|1h 45m|PM
+2027-04-29|AL|French Language & Literature|9898/22|2h|PM
+2027-04-30|IG|Chinese as a Second Language|0523/12|2h|AM
+2027-04-30|IG|Bahasa Indonesia|0538/01|1h 45m|AM
+2027-04-30|IG|First Language Malay|0696/01|2h|AM
+2027-04-30|AS|Global Perspectives & Research|9239/12|1h 30m|AM
+2027-04-30|IG|Pakistan Studies|0448/01|1h 30m|PM
+2027-04-30|IG|First Language Chinese|0509/22|2h|PM
+2027-04-30|OL|Pakistan Studies|2059/01|1h 30m|PM
+2027-04-30|OL|Bengali|3204/02|1h 30m|PM
+2027-04-30|OL|Sinhala|3205/02|1h 30m|PM
+2027-04-30|OL|Tamil|3226/02|1h 30m|PM
+2027-04-30|AS|History|9489/12|1h 15m|PM
+2027-04-30|AS|Thinking Skills|9694/22|1h 45m|PM
+2027-04-30|AS|Design & Technology|9705/12|2h 15m|PM
+2027-05-03|IG|First Language Malay|0696/02|2h|AM
+2027-05-03|OL|Physics|5054/22|1h 45m|AM
+2027-05-03|AS|English General Paper|8021/22|1h 45m|AM
+2027-05-03|IG|Swahili (Listening)|0262/02|45m|PM
+2027-05-03|IG|Pakistan Studies|0448/02|1h 30m|PM
+2027-05-03|IG|First Language Thai|0518/01|2h|PM
+2027-05-03|IG|Malay|0546/22|1h|PM
+2027-05-03|9-1|Arabic|7180/01|1h 30m|PM
+2027-05-03|OL|Pakistan Studies|2059/02|1h 30m|PM
+2027-05-03|AS|Environmental Management|8291/22|1h 45m|PM
+2027-05-03|AL|Marine Science|9693/32|1h 45m|PM
+2027-05-03|AS|Portuguese Language|8684/02|1h 45m|EV
+2027-05-03|AL|Portuguese|9718/02|1h 45m|EV
+2027-05-04|IG|Literature in Spanish|0474/22|2h|AM
+2027-05-04|IG|Bahasa Indonesia|0538/02|1h 45m|AM
+2027-05-04|OL|Biology|5090/22|1h 45m|AM
+2027-05-04|AS|Language & Literature in English|8695/12|2h|AM
+2027-05-04|AS|English Language|9093/22|2h|AM
+2027-05-04|IG|Sanskrit|0499/22|1h 30m|PM
+2027-05-04|IG|German (Listening - Multiple Choice)|0525/12|50m|PM
+2027-05-04|IG|German|0525/42|1h|PM
+2027-05-04|IG|Italian|0535/22|1h|PM
+2027-05-04|IG|Urdu as a Second Language (Listening)|0539/02|45m|PM
+2027-05-04|OL|First Language Urdu|3247/02|2h|PM
+2027-05-04|OL|Second Language Urdu|3248/02|1h 30m|PM
+2027-05-04|AS|Business|9609/12|1h 15m|PM
+2027-05-04|AL|Thinking Skills|9694/32|2h|PM
+2027-05-05|IG|Islamiyat|0493/22|1h 30m|AM
+2027-05-05|IG|French|0520/22|1h|AM
+2027-05-05|OL|Islamiyat|2058/22|1h 30m|AM
+2027-05-05|AS|Media Studies|9607/22|2h|AM
+2027-05-05|AS|Economics|9708/22|2h|AM
+2027-05-05|AL|Chemistry|9701/42|2h|AM
+2027-05-05|IG|Mathematics (Without Coursework) (Core)|0580/32|1h 30m|PM
+2027-05-05|IG|Mathematics (Without Coursework) (Extended)|0580/42|2h|PM
+2027-05-05|OL|Mathematics Syllabus D|4024/22|2h|PM
+2027-05-05|AL|Marine Science|9693/42|1h 45m|PM
+2027-05-05|AL|Design & Technology|9705/32|2h 30m|PM
+2027-05-06|IG|Psychology|0266/12|1h 30m|AM
+2027-05-06|IG|Cambridge International Mathematics (Core)|0607/32|1h 15m|AM
+2027-05-06|IG|Cambridge International Mathematics (Extended)|0607/42|1h 30m|AM
+2027-05-06|OL|English Language|1123/12|2h|AM
+2027-05-06|AS|Geography|9696/12|1h 30m|AM
+2027-05-06|AS|Biology (Practical - Advanced)|9700/33|2h|AM
+2027-05-06|IG|Information & Communication Technology|0417/12|1h 30m|PM
+2027-05-06|IG|Travel & Tourism|0471/12|1h 30m|PM
+2027-05-06|IG|Statistics|0479/12|2h 15m|PM
+2027-05-06|IG|Latin|0480/12|1h 30m|PM
+2027-05-06|AS|Further Mathematics|9231/12|2h|PM
+2027-05-06|AS|History|9489/22|1h 45m|PM
+2027-05-06|AL|Urdu Language & Literature|9866/03|2h|PM
+2027-05-07|IG|World Literature|0408/22|1h 15m|AM
+2027-05-07|IG|Physics (Core)|0625/32|1h 15m|AM
+2027-05-07|IG|Physics (Extended)|0625/42|1h 15m|AM
+2027-05-07|AL|English Language|9093/32|2h 15m|AM
+2027-05-07|IG|Design & Technology|0445/12|1h 15m|PM
+2027-05-07|IG|History|0470/12|2h|PM
+2027-05-07|OL|History|2147/12|2h|PM
+2027-05-07|AS|Mathematics (Pure Mathematics 2)|9709/22|1h 15m|PM
+2027-05-07|AS|Mathematics (Mechanics)|9709/42|1h 15m|PM
+2027-05-07|AL|Thinking Skills|9694/42|1h 45m|PM
+2027-05-07|AL|Mathematics (Probability & Statistics 2)|9709/62|1h 15m|PM
+2027-05-07|AS|Portuguese Language|8684/03|1h 30m|EV
+2027-05-07|AL|Portuguese|9718/03|1h 30m|EV
+2027-05-10|IG|Computer Science|0478/12|1h 45m|AM
+2027-05-10|IG|Cambridge International Mathematics (Core)|0607/52|1h 15m|AM
+2027-05-10|IG|Cambridge International Mathematics (Extended)|0607/62|1h 30m|AM
+2027-05-10|OL|Computer Science|2210/12|1h 45m|AM
+2027-05-10|AS|Literature in English|9695/22|2h|AM
+2027-05-10|AL|Physics|9702/42|2h|AM
+2027-05-10|IG|History|0470/22|1h 45m|PM
+2027-05-10|IG|First Language German|0505/01|2h|PM
+2027-05-10|IG|German|0525/22|1h|PM
+2027-05-10|OL|History|2147/22|1h 45m|PM
+2027-05-10|AS|Spanish Language (Listening - Multiple Choice)|8022/12|1h|PM
+2027-05-10|AS|Arabic Language|8680/22|1h 45m|PM
+2027-05-10|AS|Computer Science|9618/12|1h 30m|PM
+2027-05-10|AS|Information Technology|9626/12|1h 45m|PM
+2027-05-10|AS|Accounting|9706/22|1h 45m|PM
+2027-05-10|AL|Arabic|9680/22|1h 45m|PM
+2027-05-10|AL|Spanish Language & Literature|9844/32|2h|PM
+2027-05-11|IG|World Literature|0408/32|1h 30m|AM
+2027-05-11|IG|Biology (Practical)|0610/52|1h 15m|AM
+2027-05-11|IG|Biology (Alternative to Practical)|0610/62|1h|AM
+2027-05-11|IG|Combined Science (Practical)|0653/52|1h 15m|AM
+2027-05-11|IG|Combined Science (Alternative to Practical)|0653/62|1h|AM
+2027-05-11|IG|Co-ordinated Sciences (Double Award) (Practical)|0654/52|2h|AM
+2027-05-11|IG|Co-ordinated Sciences (Double Award) (Alternative to Practical)|0654/62|1h 30m|AM
+2027-05-11|OL|Biology (Practical)|5090/32|1h 30m|AM
+2027-05-11|OL|Biology (Alternative to Practical)|5090/42|1h|AM
+2027-05-11|AS|Geography|9696/22|1h 30m|AM
+2027-05-11|AL|Biology|9700/42|2h|AM
+2027-05-11|IG|Latin|0480/22|1h 30m|PM
+2027-05-11|IG|Sociology|0495/12|2h|PM
+2027-05-11|IG|First Language French|0501/02|2h|PM
+2027-05-11|IG|Marine Science|0697/12|1h 45m|PM
+2027-05-11|OL|Sociology|2251/12|2h|PM
+2027-05-11|AS|Sociology|9699/12|1h 30m|PM
+2027-05-11|AS|Mathematics (Probability & Statistics 1)|9709/52|1h 15m|PM
+2027-05-12|IG|Business|0264/12|1h 30m|AM
+2027-05-12|IG|Chinese as a Second Language (Listening)|0523/22|45m|AM
+2027-05-12|IG|Mandarin Chinese|0547/22|1h 15m|AM
+2027-05-12|OL|Business|7081/12|1h 30m|AM
+2027-05-12|AS|Physics|9702/22|1h 15m|AM
+2027-05-12|AL|Media Studies|9607/42|2h|AM
+2027-05-12|AL|Physics|9702/52|1h 15m|AM
+2027-05-12|IG|Literature in English|0475/12|1h 30m|PM
+2027-05-12|IG|Malay|0546/42|1h|PM
+2027-05-12|OL|Literature in English|2010/12|1h 30m|PM
+2027-05-12|AS|Business|9609/22|1h 30m|PM
+2027-05-13|IG|Chemistry (Practical)|0620/52|1h 15m|AM
+2027-05-13|IG|Chemistry (Alternative to Practical)|0620/62|1h|AM
+2027-05-13|IG|Combined Science (Core)|0653/32|1h 15m|AM
+2027-05-13|IG|Combined Science (Extended)|0653/42|1h 15m|AM
+2027-05-13|IG|Co-ordinated Sciences (Double Award) (Core)|0654/32|2h|AM
+2027-05-13|IG|Co-ordinated Sciences (Double Award) (Extended)|0654/42|2h|AM
+2027-05-13|OL|Chemistry (Practical)|5070/32|1h 30m|AM
+2027-05-13|OL|Chemistry (Alternative to Practical)|5070/42|1h|AM
+2027-05-13|AS|Biology|9700/22|1h 15m|AM
+2027-05-13|AL|Biology|9700/52|1h 15m|AM
+2027-05-13|AL|Psychology|9990/32|1h 30m|AM
+2027-05-13|IG|Geography|0460/22|1h 45m|PM
+2027-05-13|IG|First Language Arabic|0508/01|2h|PM
+2027-05-13|IG|First Language Turkish|0513/02|2h|PM
+2027-05-13|IG|First Language Thai|0518/02|2h|PM
+2027-05-13|IG|Urdu as a Second Language|0539/01|2h|PM
+2027-05-13|9-1|Arabic|7180/02|1h 30m|PM
+2027-05-13|AS|Computer Science|9618/22|2h|PM
+2027-05-13|AL|History|9489/32|1h 15m|PM
+2027-05-13|AL|Business|9609/32|1h 45m|PM
+2027-05-14|IG|First Language English (Oral Endorsement)|0500/22|2h|AM
+2027-05-14|AL|Literature in English|9695/32|2h|AM
+2027-05-14|AL|Geography|9696/32|1h 30m|AM
+2027-05-14|IG|Travel & Tourism|0471/22|2h|PM
+2027-05-14|IG|Spanish|0530/22|1h|PM
+2027-05-14|IG|Marine Science|0697/22|1h 45m|PM
+2027-05-14|AS|Sociology|9699/22|1h 30m|PM
+2027-05-14|AL|Mathematics (Pure Mathematics 3)|9709/32|1h 50m|PM
+2027-05-18|IG|Psychology|0266/22|1h 20m|AM
+2027-05-18|IG|Additional Mathematics|0606/12|2h|AM
+2027-05-18|OL|Additional Mathematics|4037/12|2h|AM
+2027-05-18|AS|Physics (Practical - Advanced)|9702/34|2h|AM
+2027-05-18|AL|Psychology|9990/42|1h 30m|AM
+2027-05-18|IG|Geography|0460/42|1h 30m|PM
+2027-05-18|IG|First Language German|0505/02|2h|PM
+2027-05-18|AS|Spanish Language (Multiple Choice)|8022/22|1h 30m|PM
+2027-05-18|AL|Accounting|9706/32|1h 30m|PM
+2027-05-18|AL|Spanish Language & Literature (Multiple Choice)|9844/12|1h 30m|PM
+2027-05-19|IG|Accounting|0452/22|1h 45m|AM
+2027-05-19|IG|Computer Science|0478/22|1h 45m|AM
+2027-05-19|OL|Computer Science|2210/22|1h 45m|AM
+2027-05-19|OL|Accounting|7707/22|1h 45m|AM
+2027-05-19|AS|Chemistry|9701/22|1h 15m|AM
+2027-05-19|AL|Literature in English|9695/42|2h|AM
+2027-05-19|AL|Chemistry|9701/52|1h 15m|AM
+2027-05-19|IG|Literature in English|0475/22|1h 30m|PM
+2027-05-19|IG|Literature in English|0475/32|45m|PM
+2027-05-19|IG|Literature in English|0475/42|1h 15m|PM
+2027-05-19|OL|Literature in English|2010/22|1h 30m|PM
+2027-05-19|AS|French Language (Listening - Multiple Choice)|8028/12|1h|PM
+2027-05-19|AS|Sport & Physical Education|8386/12|1h 45m|PM
+2027-05-20|IG|First Language Vietnamese|0695/01|2h|AM
+2027-05-20|AS|Biology (Practical - Advanced)|9700/34|2h|AM
+2027-05-21|IG|Business|0264/22|1h 30m|AM
+2027-05-21|IG|First Language Spanish|0502/12|2h|AM
+2027-05-21|OL|Business|7081/22|1h 30m|AM
+2027-05-21|AL|Geography|9696/42|1h 30m|AM
+2027-05-20|IG|Physical Education|0413/12|1h 45m|PM
+2027-05-20|IG|History|0470/42|1h|PM
+2027-05-20|AL|Travel & Tourism|9395/32|1h 30m|PM
+2027-05-20|AL|Business|9609/42|1h 15m|PM
+2027-05-20|AL|Urdu Language & Literature (Multiple Choice)|9866/01|1h 30m|PM
+2027-05-21|IG|Music (Listening)|0410/12|1h 15m|PM
+2027-05-21|IG|Statistics|0479/22|2h 15m|PM
+2027-05-21|AL|History|9489/42|1h 45m|PM
+2027-05-21|AL|Computer Science (Advanced)|9618/32|1h 30m|PM
+2027-05-21|AL|Information Technology (Advanced)|9626/32|1h 45m|PM
+2027-05-24|IG|English (as an Additional Language) (Listening - Multiple Choice)|0472/12|50m|AM
+2027-05-24|IG|English as a Second Language (Speaking Endorsement) (Listening)|0510/22|50m|AM
+2027-05-24|IG|English as a Second Language (Count-in Speaking) (Listening)|0511/22|50m|AM
+2027-05-24|IG|Environmental Management|0680/12|1h 45m|AM
+2027-05-24|OL|Environmental Management|5014/12|1h 45m|AM
+2027-05-24|AL|Economics|9708/42|2h|AM
+2027-05-24|IG|First Language Arabic|0508/02|2h|PM
+2027-05-24|IG|Arabic (Listening - Multiple Choice)|0544/12|50m|PM
+2027-05-24|IG|Arabic|0544/42|1h|PM
+2027-05-24|IG|Malay (Listening - Multiple Choice)|0546/12|50m|PM
+2027-05-24|OL|Bangladesh Studies|7094/01|1h 30m|PM
+2027-05-24|AS|Drama|9482/12|2h|PM
+2027-05-24|AS|Music (Listening)|9483/12|2h|PM
+2027-05-25|IG|Physics (Practical)|0625/52|1h 15m|AM
+2027-05-25|IG|Physics (Alternative to Practical)|0625/62|1h|AM
+2027-05-25|OL|Physics (Practical)|5054/32|1h 30m|AM
+2027-05-25|OL|Physics (Alternative to Practical)|5054/42|1h|AM
+2027-05-25|AL|English Language|9093/42|2h 15m|AM
+2027-05-25|AL|Travel & Tourism|9395/42|1h 30m|PM
+2027-05-25|AL|Arabic|9680/42|2h 30m|PM
+2027-05-25|AL|Accounting|9706/42|1h|PM
+2027-05-26|IG|Economics|0455/22|2h|AM
+2027-05-26|OL|Economics|2281/22|2h|AM
+2027-05-26|AS|Chinese Language (Multiple Choice)|8238/22|1h 30m|AM
+2027-05-26|AS|Law|9084/12|1h 30m|AM
+2027-05-26|IG|Spanish (Listening - Multiple Choice)|0530/12|50m|PM
+2027-05-26|IG|Spanish|0530/42|1h|PM
+2027-05-26|OL|Biblical Studies|2035/12|1h 30m|PM
+2027-05-26|AS|German Language|8027/32|1h 30m|PM
+2027-05-26|AS|French Language (Multiple Choice)|8028/22|1h 30m|PM
+2027-05-26|AS|Further Mathematics|9231/32|1h 30m|PM
+2027-05-26|AL|German Language & Literature|9897/22|2h|PM
+2027-05-27|IG|Additional Mathematics|0606/22|2h|AM
+2027-05-27|IG|Japanese|0716/02|1h|AM
+2027-05-27|OL|Additional Mathematics|4037/22|2h|AM
+2027-05-27|AS|Chemistry (Practical - Advanced)|9701/34|2h|AM
+2027-05-27|IG|Sociology|0495/22|1h 45m|PM
+2027-05-27|OL|Sociology|2251/22|1h 45m|PM
+2027-05-27|AS|Arabic Language|8680/32|1h 30m|PM
+2027-05-27|AL|Arabic|9680/32|1h 30m|PM
+2027-05-27|AL|Sociology|9699/32|1h 15m|PM
+2027-05-28|IG|Environmental Management|0680/22|1h 45m|AM
+2027-05-28|OL|Environmental Management|5014/22|1h 45m|AM
+2027-05-28|AS|Law|9084/22|1h 30m|AM
+2027-05-28|IG|Drama|0411/12|2h 30m|PM
+2027-05-28|IG|Design & Technology|0445/32|1h|PM
+2027-05-28|IG|Design & Technology|0445/42|1h|PM
+2027-05-28|IG|Design & Technology|0445/52|1h|PM
+2027-05-28|AL|Further Mathematics|9231/22|2h|PM
+2027-05-28|AL|French Language & Literature|9898/32|2h|PM
+2027-05-31|IG|First Language Vietnamese|0695/02|2h|AM
+2027-05-31|AS|Chinese Language (Listening - Multiple Choice)|8238/12|1h|AM
+2027-05-31|AL|Chinese Language & Literature (Multiple Choice)|9868/12|1h 30m|AM
+2027-05-31|OL|Bangladesh Studies|7094/02|1h 30m|PM
+2027-05-31|AL|German Language & Literature|9897/32|2h|PM
+2027-06-01|IG|First Language Spanish|0502/22|2h|AM
+2027-06-01|AL|Law|9084/32|1h 30m|AM
+2027-06-01|OL|Commerce|7100/22|2h|PM
+2027-06-01|AS|Further Mathematics|9231/42|1h 30m|PM
+2027-06-01|AL|Sociology|9699/42|1h 45m|PM
+2027-06-01|AL|French Language & Literature (Multiple Choice)|9898/12|1h 30m|PM
+2027-06-01|AL|Portuguese|9718/04|2h 30m|EV
+2027-06-02|IG|Physics (Multiple Choice - Core)|0625/12|45m|AM
+2027-06-02|IG|Physics (Multiple Choice - Extended)|0625/22|45m|AM
+2027-06-02|IG|Combined Science (Multiple Choice - Core)|0653/12|45m|AM
+2027-06-02|IG|Combined Science (Multiple Choice - Extended)|0653/22|45m|AM
+2027-06-02|IG|Co-ordinated Sciences (Double Award) (Multiple Choice - Core)|0654/12|45m|AM
+2027-06-02|IG|Co-ordinated Sciences (Double Award) (Multiple Choice - Extended)|0654/22|45m|AM
+2027-06-02|IG|Japanese (Listening - Multiple Choice)|0716/01|50m|AM
+2027-06-02|OL|Biblical Studies|2035/22|1h 30m|PM
+2027-06-02|AS|German Language (Listening - Multiple Choice)|8027/12|1h|PM
+2027-06-02|AL|Arabic|9680/52|45m|PM
+2027-06-02|AL|German Language & Literature (Multiple Choice)|9897/12|1h 30m|PM
+2027-06-03|IG|Accounting (Multiple Choice)|0452/12|1h 30m|AM
+2027-06-03|OL|Accounting (Multiple Choice)|7707/12|1h 30m|AM
+2027-06-03|IG|Enterprise|0454/12|1h 30m|PM
+2027-06-03|AS|Accounting (Multiple Choice)|9706/12|1h|PM
+2027-06-04|AL|Law|9084/42|1h 30m|AM
+2027-06-04|OL|Commerce (Multiple Choice)|7100/12|1h|PM
+2027-06-04|AS|German Language (Multiple Choice)|8027/22|1h 30m|PM
+2027-06-07|IG|French (Listening - Multiple Choice)|0520/12|50m|AM
+2027-06-07|AS|Economics (Multiple Choice)|9708/12|1h|AM
+2027-06-08|IG|Biology (Multiple Choice - Core)|0610/12|45m|AM
+2027-06-08|IG|Biology (Multiple Choice - Extended)|0610/22|45m|AM
+2027-06-08|OL|Biology (Multiple Choice)|5090/12|1h|AM
+2027-06-08|AS|Chemistry (Multiple Choice)|9701/12|1h 15m|AM
+2027-06-08|IG|Food & Nutrition|0648/12|2h|PM
+2027-06-08|OL|Food & Nutrition|6065/12|2h|PM
+2027-06-09|OL|Physics (Multiple Choice)|5054/12|1h|AM
+2027-06-09|AS|Biology (Multiple Choice)|9700/12|1h 15m|AM
+2027-06-10|IG|Chemistry (Multiple Choice - Core)|0620/12|45m|AM
+2027-06-10|IG|Chemistry (Multiple Choice - Extended)|0620/22|45m|AM
+2027-06-10|OL|Chemistry (Multiple Choice)|5070/12|1h|AM
+2027-06-10|AS|Physics (Multiple Choice)|9702/12|1h 15m|AM
+2027-06-11|IG|Economics (Multiple Choice)|0455/12|1h|AM
+2027-06-11|OL|Economics (Multiple Choice)|2281/12|1h|AM
+2027-06-11|AL|Economics (Multiple Choice)|9708/32|1h 15m|AM
