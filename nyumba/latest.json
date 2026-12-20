@@ -1,0 +1,16 @@
+{
+  "version": "1.7.0",
+  "date": "2026-12-21",
+  "installer": "https://github.com/infinitytimetable/infinite-timetable/raw/main/nyumba/Nyumba-Planner-Setup-1.7.0.exe",
+  "sha256": "a458250c1a6a513ee93bc06200dc2ad65b6326ae3110e02eb12719677c289cfb",
+  "notes": [
+    "Basic and Pro editions with unlock codes, and a 30-day Pro trial",
+    "Automatic backups of every project",
+    "Updates and new price lists from the internet",
+    "Steel schedule (bar bending schedule)",
+    "Council submission pack in one PDF",
+    "Tile layouts with cuts and boxes to buy",
+    "360-degree room views for phones, with a QR code",
+    "Fixes: realistic people inside rooms, and project files now reopen with all their settings"
+  ]
+}
