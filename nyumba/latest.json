@@ -1,16 +1,18 @@
 {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "date": "2026-12-21",
-  "installer": "https://github.com/infinitytimetable/infinite-timetable/raw/main/nyumba/Nyumba-Planner-Setup-1.7.0.exe",
-  "sha256": "a458250c1a6a513ee93bc06200dc2ad65b6326ae3110e02eb12719677c289cfb",
+  "installer": "https://github.com/infinitytimetable/infinite-timetable/raw/main/nyumba/Nyumba-Planner-Setup-1.7.1.exe",
+  "sha256": "7cb2280c7ab7e8f5a0dcca66fe96033a544597693e891c76e7b59de45be7c17d",
   "notes": [
+    "Cars, pickups and minibuses now appear only where they fit: never inside a building, across a wall or off the plot",
+    "The car on the driveway stops in front of the house",
+    "The site video car parks in a bay that fits",
     "Basic and Pro editions with unlock codes, and a 30-day Pro trial",
     "Automatic backups of every project",
     "Updates and new price lists from the internet",
     "Steel schedule (bar bending schedule)",
     "Council submission pack in one PDF",
     "Tile layouts with cuts and boxes to buy",
-    "360-degree room views for phones, with a QR code",
-    "Fixes: realistic people inside rooms, and project files now reopen with all their settings"
+    "360-degree room views for phones, with a QR code"
   ]
 }
