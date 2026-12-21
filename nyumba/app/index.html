@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nyumba House Planner</title>
-<meta name="claude:search" content="House and building plan software for drawing floor plans, site layouts, electrical, plumbing and structural drawings. It gives Zambian cost estimates, steel schedules, tile layouts, council submission packs, realistic 3D views, videos and 360-degree room views. Similar to a simple home design or architecture CAD app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -162,7 +161,7 @@ ul.tips{padding-left:18px;margin:8px 0;color:var(--muted);font-size:13.5px}
  .hide-s{display:none}
 }
 /* 1.7.0 */
-.licbar{position:fixed;left:50%;top:62px;transform:translateX(-50%);z-index:40;border:0;border-radius:20px;padding:8px 16px;background:#24272b;color:#fff;font:600 13px system-ui,Arial;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
+.licbar{position:absolute;right:8px;top:8px;z-index:5;border:0;border-radius:14px;padding:5px 10px;background:rgba(36,39,43,.86);color:#fff;font:600 12px/1.2 system-ui,Arial;cursor:pointer;max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .licbar.warn{background:#b9481f}
 .licov{position:fixed;inset:0;z-index:60;background:rgba(20,22,26,.55);display:flex;align-items:center;justify-content:center;padding:16px}
 .licov[data-lock]{background:#24272b;z-index:90}
@@ -172,7 +171,7 @@ ul.tips{padding-left:18px;margin:8px 0;color:var(--muted);font-size:13.5px}
 .ledt{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:13px}.ledt td,.ledt th{border-bottom:1px solid #e4dfd6;padding:5px 6px;text-align:center}.ledt td:first-child{text-align:left}
 .lerr{color:#b3261e;min-height:1.2em;margin:6px 0}.lwarn{color:#b9481f}.lok{color:#2f7d4f}
 .procard{border:1px dashed #c9bfae;border-radius:10px;padding:10px 12px;margin:10px 0;background:#faf7f2}
-.updbar{position:fixed;left:50%;top:100px;transform:translateX(-50%);z-index:45;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;color:#222;border:1px solid #e4dfd6;border-radius:12px;padding:8px 12px;box-shadow:0 6px 18px rgba(0,0,0,.18);font:13px system-ui,Arial;max-width:94vw}
+.updbar{position:absolute;left:8px;right:8px;top:40px;margin:0 auto;width:max-content;z-index:6;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;color:#222;border:1px solid #e4dfd6;border-radius:12px;padding:8px 12px;box-shadow:0 6px 18px rgba(0,0,0,.18);font:13px system-ui,Arial;max-width:94vw}
 .baklist{display:flex;flex-direction:column;gap:4px}.bakrow{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #eee;padding:4px 0}
 .tscroll{max-height:46vh;overflow:auto;margin:8px 0}.ctab.small{font-size:12px}
 .tilegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:10px 0}.tilecard{border:1px solid #e4dfd6;border-radius:10px;padding:8px}.tilecard svg{display:block;margin:6px 0;max-width:100%;height:auto}
@@ -5475,7 +5474,7 @@ const bayFits=b=>{const s=b.rot%180;return vehOK(b.x,b.y,s?.95:2.3,s?2.3:.95)};
    Pro   = no Nyumba branding, plus quotations, payments and receipts, rental income and home loan.
    Trial = 30 days of Pro on each computer, then 10 days of Basic with no printing or exporting,
            then only the unlock screen. Codes are tied to the buyer's name and never expire. */
-const APP_VERSION='1.7.1';
+const APP_VERSION='1.7.2';
 const SHA256=(()=>{const K=new Uint32Array([0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2]);
  return b=>{const l=b.length,n=((l+9+63)>>6)<<6,m=new Uint8Array(n);m.set(b);m[l]=0x80;const bl=l*8;for(let i=0;i<4;i++)m[n-1-i]=(bl/Math.pow(2,8*i))&255;
   const H=new Uint32Array([0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19]),w=new Uint32Array(64),r=(x,s)=>(x>>>s)|(x<<(32-s));
@@ -5512,8 +5511,8 @@ function licState(){if(licS.ed)return {ed:licS.ed,phase:'licensed',left:null};co
  if(d<TRIAL_PRO)return {ed:'pro',phase:'trial',left:TRIAL_PRO-d};if(d<TRIAL_PRO+TRIAL_BASIC)return {ed:'basic',phase:'grace',left:TRIAL_PRO+TRIAL_BASIC-d};return {ed:'none',phase:'locked',left:0}}
 const isPro=()=>licState().ed==='pro',canExport=()=>{const p=licState().phase;return p==='licensed'||p==='trial'};
 function proOnly(what){if(isPro())return true;licUI(`${what} is part of Nyumba Planner Pro.`);return false}
-function licBanner(){let b=$('#licbar');const s=licState();const txt=s.phase==='trial'?`Pro trial: ${s.left} day${s.left===1?'':'s'} left`:s.phase==='grace'?`Trial ended. Basic for ${s.left} more day${s.left===1?'':'s'}, with printing and exporting turned off`:'';
- if(!txt){b&&b.remove();return}if(!b){b=document.createElement('button');b.id='licbar';b.className='licbar';b.onclick=()=>licUI();document.body.appendChild(b)}b.textContent=txt+' · Enter unlock code';b.classList.toggle('warn',s.phase==='grace')}
+function licBanner(){let b=$('#licbar');const s=licState();const txt=s.phase==='trial'?`Pro trial · ${s.left} day${s.left===1?'':'s'} left`:s.phase==='grace'?`Trial ended · no printing · ${s.left} day${s.left===1?'':'s'} left`:'';
+ if(!txt){b&&b.remove();return}if(!b){b=document.createElement('button');b.id='licbar';b.className='licbar';b.onclick=()=>licUI();b.title='Enter an unlock code';($('#stage')||document.body).appendChild(b)}b.textContent=txt;b.classList.toggle('warn',s.phase==='grace')}
 function licApply(){licBanner();const s=licState();if(s.phase==='locked')licUI(null,true);else{const l=$('#licov');if(l&&l.dataset.lock)l.remove()}}
 function licUI(reason,locked){let o=$('#licov');if(o)o.remove();o=document.createElement('div');o.id='licov';o.className='licov';if(locked)o.dataset.lock='1';const s=licState();
  const st=s.phase==='licensed'?`<p class="lok">Licensed to <b>${esc(licS.name)}</b> · Nyumba Planner <b>${s.ed==='pro'?'Pro':'Basic'}</b></p>`:s.phase==='trial'?`<p>You are trying <b>Nyumba Planner Pro</b> free: <b>${s.left} day${s.left===1?'':'s'}</b> left.</p>`:s.phase==='grace'?`<p class="lwarn">The 30-day trial has ended. You can keep drawing in Basic for <b>${s.left} more day${s.left===1?'':'s'}</b>, but printing and exporting are off.</p>`:`<p class="lwarn">The trial has ended. Enter an unlock code to keep using Nyumba Planner.</p>`;
@@ -5591,7 +5590,7 @@ async function updCheck(manual){UPD.err='';try{const [a,p]=await Promise.all([ne
   if(!a&&!p)throw new Error('offline');UPD.checked=Date.now();try{localStorage.setItem('nyumba.updChecked',String(UPD.checked))}catch(e){}
   UPD.app=a&&a.version&&verCmp(a.version,APP_VERSION)>0?a:null;const cur=pricesCurrent();UPD.prices=p&&p.date&&(!cur||p.date>cur.date)?p:null;updBanner();
   if(manual)toast(UPD.app||UPD.prices?'Updates found':'Nyumba Planner and its prices are up to date')}catch(e){UPD.err='Could not reach the update site. Check the internet connection.';if(manual)toast(UPD.err)}}
-function updBanner(){let b=$('#updbar');if(!UPD.app&&!UPD.prices){b&&b.remove();return}if(!b){b=document.createElement('div');b.id='updbar';b.className='updbar';document.body.appendChild(b)}
+function updBanner(){let b=$('#updbar');if(!UPD.app&&!UPD.prices){b&&b.remove();return}if(!b){b=document.createElement('div');b.id='updbar';b.className='updbar';($('#stage')||document.body).appendChild(b)}
  b.innerHTML=`${UPD.app?`<span>Nyumba Planner <b>${esc(UPD.app.version)}</b> is ready.</span><button class="btn pri" id="updGo">Update now</button>`:''}${UPD.prices?`<span>New price list: <b>${esc(UPD.prices.title||UPD.prices.date)}</b></span><button class="btn" id="updPr">Use new prices</button>`:''}<button class="btn" id="updMore">Details</button><button class="hb" id="updX" aria-label="Hide">✕</button>`;
  const g=$('#updGo');if(g)g.onclick=updInstall;const pr=$('#updPr');if(pr)pr.onclick=updPrices;$('#updMore').onclick=()=>updUI();$('#updX').onclick=()=>b.remove()}
 function updPrices(){const P=UPD.prices;if(!P)return;const n=pricesApply(P);try{localStorage.setItem('nyumba.prices',JSON.stringify(P))}catch(e){}UPD.prices=null;updBanner();try{panel()}catch(e){}
